@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marcus’ Web • Photos</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+   /* ========================
+   PHOTO INTRO
+   ======================== */
+
+.photo-intro {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background: linear-gradient(135deg, #81b673, #0d2e5d);
+  color: white;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.photo-intro-text {
+  font-size: 1.15rem;
+  transition: transform 0.3s ease;
+}
+
+.photo-intro-text:hover {
+  transform: scale(1.08);
+}
+
+/* ========================
+   PHOTO GALLERY LAYOUT
+   ======================== */
+
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #eef3ef;
+  border: 4px solid #000;
+  border-radius: 24px;
+}
+
+/* ========================
+   PHOTO BOX
+   ======================== */
+
+.photo-box {
+  position: relative;
+  background: white;
+  border: 10px solid white;
+  outline: 4px solid black;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 220px;
+  transition: transform 0.3s ease;
+}
+
+.photo-box:hover {
+  transform: scale(1.05);
+}
+
+.photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ========================
+   CAPTION INSIDE IMAGE
+   ======================== */
+
+.photo-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px 0;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  font-family: "MoonTime", "Brush Script MT", cursive;
+  font-size: 1rem;
+  z-index: 5;
+}
+
+/* ========================
+   SIZE VARIATIONS
+   ======================== */
+
+.photo-box.big {
+  grid-column: span 2;
+  height: 260px;
+}
+
+.photo-box.small {
+  height: 180px;
+}
+
+/* ========================
+   TILT VARIATIONS
+   ======================== */
+
+.tilt-left {
+  transform: rotate(-3deg);
+}
+
+.tilt-right {
+  transform: rotate(3deg);
+}
+
+/* ========================
+   MOBILE
+   ======================== */
+
+@media (max-width: 900px) {
+  .photo-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-box.big {
+    grid-column: span 1;
+  }
+}
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Marcus’ Web</h1>
+    <p>DigiComm 10/11</p>
+  </header>
+
+  <!-- NAV — MATCHES PODCAST / VIDEO -->
+  <nav aria-label="Main navigation">
+    <div class="nav-left">
+      <a href="index.html" class="nav-home">
+        <img src="logo.png" alt="Home">
+      </a>
+
+      <a href="learn.html" class="fancy-title">Learn</a>
+      <a href="podcast.html" class="fancy-title">Podcast</a>
+      <a href="video.html" class="fancy-title">Video</a>
+      <a href="photos.html" class="fancy-title">Photos</a>
+      <a href="contact.html" class="fancy-title">Contact</a>
+    </div>
+
+    <div class="nav-right">
+      <img src="banner.png" alt="Banner">
+    </div>
+  </nav>
+
+<main>
+
+  <section class="photo-intro">
+    <h2 class="fancy-title">Photos</h2>
+
+    <p class="photo-intro-text">
+      This section includes a small collection of photos from my life and images
+      that I personally like. The purpose of this section is to give viewers a
+      better sense of who I am beyond my projects and to show how images can
+      communicate personality and interests without using words.
+    </p>
+  </section>
+
+  <section class="photo-gallery">
+
+    <div class="photo-box big tilt-left">
+      <img src="ground.jpg" alt="">
+      <p class="photo-caption">Geyser in Iceland.</p>
+    </div>
+
+    <div class="photo-box small tilt-right">
+      <img src="marcus.png" alt="">
+      <p class="photo-caption">Pancake Amsterdam.</p>
+    </div>
+
+    <div class="photo-box">
+      <img src="raptors.jpg" alt="">
+      <p class="photo-caption">Raps Vs. Lakers.</p>
+    </div>
+
+    <div class="photo-box big tilt-right">
+      <img src="andrew.jpg" alt="">
+      <p class="photo-caption">Downtown.</p>
+    </div>
+
+    <div class="photo-box small tilt-left">
+      <img src="biker.jpg" alt="">
+      <p class="photo-caption">Baby Photo.</p>
+    </div>
+
+    <div class="photo-box">
+      <img src="josef.jpg" alt="">
+      <p class="photo-caption">Josef.</p>
+    </div>
+
+    <div class="photo-box">
+      <img src="boxxing.jpg" alt="">
+      <p class="photo-caption">Boxxing.</p>
+    </div>
+
+  </section>
+
+</main>
+
+  <footer>
+    <p>© Marcus Groot • DigiComm 10/11</p>
+  </footer>
+
+</body>
+</html>

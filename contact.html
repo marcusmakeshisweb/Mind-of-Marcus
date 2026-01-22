@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marcus’ Web • Contact</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* ========================
+       CONTACT PAGE STYLES
+       ======================== */
+
+    .contact-wrapper {
+      max-width: 1100px;
+      margin: 3rem auto;
+      display: flex;
+      gap: 2.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .contact-box {
+      flex: 1;
+      min-width: 280px;
+      padding: 3rem 2.5rem;
+      border-radius: 20px;
+      border: 3px solid #000;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .contact-box:hover {
+      transform: scale(1.03);
+    }
+
+    .contact-green {
+      background-color: #81b673;
+      color: #000;
+    }
+
+    .contact-blue {
+      background-color: #0d2e5d;
+      color: #fff;
+    }
+
+    .contact-box h3 {
+      margin-bottom: 1rem;
+      font-size: 1.8rem;
+    }
+
+    .contact-box p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .contact-email {
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin-top: 1rem;
+      word-break: break-word;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Marcus’ Web</h1>
+    <p>DigiComm 10/11</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <div class="nav-left">
+      <a href="index.html" class="nav-home">
+        <img src="logo.png" alt="Home">
+      </a>
+
+      <a href="learn.html" class="fancy-title">Learn</a>
+      <a href="podcast.html" class="fancy-title">Podcast</a>
+      <a href="video.html" class="fancy-title">Video</a>
+      <a href="photos.html" class="fancy-title">Photos</a>
+      <a href="contact.html" class="fancy-title">Contact</a>
+    </div>
+
+    <div class="nav-right">
+      <img src="banner.png" alt="Banner">
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="contact-wrapper">
+
+      <!-- GREEN BOX -->
+      <div class="contact-box contact-green">
+        <h3>Contact</h3>
+        <p>You can reach me by email:</p>
+        <p class="contact-email">marcusgroot@icloud.com</p>
+      </div>
+
+      <!-- BLUE BOX -->
+      <div class="contact-box contact-blue">
+        <h3>Collaboration & Feedback</h3>
+        <p>
+          Please email me regarding any concerns related to school or the
+          workplace. You are also welcome to reach out if you have ideas for
+          videos, mukbang concepts, or podcast topics that Josef and I could
+          debate or discuss in future projects.
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© Marcus Groot • DigiComm 10/11</p>
+  </footer>
+
+</body>
+</html>
