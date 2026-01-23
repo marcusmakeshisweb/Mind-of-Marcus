@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marcus’ Web • Video</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- PAGE-SPECIFIC INTERACTION STYLES -->
+  <style>
+    /* VIDEO TEXT BOX INTERACTION */
+    .video-text-box:hover {
+      transform: scale(1.03);
+    }
+
+    .video-text-box.clicked {
+      transform: scale(1.08);
+    }
+
+    /* VIDEO BOX INTERACTION */
+    #video-box:hover {
+      transform: scale(1.03);
+    }
+
+    #video-box.clicked {
+      transform: scale(1.08);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Marcus’ Web</h1>
+    <p>DigiComm 10/11</p>
+  </header>
+
+  <!-- NAV — MATCHES PODCAST -->
+  <nav aria-label="Main navigation">
+    <div class="nav-left">
+      <a href="index.html" class="nav-home">
+        <img src="logo.png" alt="Home">
+      </a>
+
+      <a href="learn.html" class="fancy-title">Learn</a>
+      <a href="podcast.html" class="fancy-title">Podcast</a>
+      <a href="video.html" class="fancy-title">Video</a>
+      <a href="photos.html" class="fancy-title">Photos</a>
+      <a href="contact.html" class="fancy-title">Contact</a>
+    </div>
+
+    <div class="nav-right">
+      <img src="banner.png" alt="Banner">
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- TOP BLUE TITLE BOX -->
+    <section style="
+      background:#0d2e5d;
+      color:white;
+      text-align:center;
+      padding:2.5rem 1rem;
+      border-radius:16px;
+      max-width:900px;
+      margin:2rem auto;
+    ">
+      <h3 class="fancy-title">Video Project</h3>
+      <p style="font-size:1.1rem; margin-top:0.5rem;">
+        Red 40 Mukbang
+      </p>
+    </section>
+
+    <!-- OVAL TEXT BOX (HOVER + CLICK WORKING) -->
+    <section
+      class="video-text-box"
+      onclick="this.classList.toggle('clicked')"
+      style="
+        max-width:900px;
+        margin:2.5rem auto;
+        padding:2.5rem 3rem;
+        background:royalblue;
+        border:3px solid black;
+        border-radius:999px;
+        color:white;
+        text-align:center;
+        transition:transform 0.25s ease;
+        cursor:pointer;
+      "
+    >
+      <h3 class="fancy-title" style="margin-bottom:1rem;">
+        Red 40 Mukbang
+      </h3>
+
+      <p style="line-height:1.6;">
+        This video is a mukbang-style project focused on consuming foods with Red 40
+        while discussing its presence in popular snacks. The video uses humor and
+        trending formats to draw attention to a more serious topic about food additives.
+        From this project, I learned how to structure a video, maintain audience
+        attention, and use visual media to communicate a message effectively.
+      </p>
+    </section>
+
+    <!-- YOUTUBE VIDEO -->
+    <section style="display:flex; justify-content:center; margin:3rem 0;">
+      <div
+        id="video-box"
+        onclick="this.classList.toggle('clicked')"
+        style="
+          width:85%;
+          max-width:900px;
+          border:3px solid #0d2e5d;
+          border-radius:18px;
+          overflow:hidden;
+          transition:transform 0.25s ease;
+          cursor:pointer;
+        "
+      >
+        <iframe
+          width="100%"
+          height="480"
+          src="https://www.youtube.com/embed/-wF-81879lY"
+          title="Red 40 Mukbang"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© Marcus Groot • DigiComm 10/11</p>
+  </footer>
+
+</body>
+</html>
